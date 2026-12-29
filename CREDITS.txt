@@ -1,0 +1,6 @@
+3D car models (CC BY 4.0, resized and compressed): Aventador SV Police Dubai by SDC PERFORMANCE; Bugatti Bolide II by dannzjs; 2020 Koenigsegg Jesko Attack by amogusstrikesback2
+Licence: http://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/3d-models/lamborghini-aventador-sv-police-dubai-57b4d2fb00b54f80b9370fb117a67aeb
+https://sketchfab.com/3d-models/bugatti-bolide-ii-636c007e2e65408095c9aee5cc0ef093
+https://sketchfab.com/3d-models/2020-koenigsegg-jesko-attack-52c2fdb9386e40ad82190560d4452e01
+HDRI skies: quarry_01, venice_sunset, moonless_golf (Poly Haven, CC0), copied from the three.js examples.
